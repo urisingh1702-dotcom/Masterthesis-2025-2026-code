@@ -1,0 +1,35 @@
+admittance_controller:
+  ros__parameters:
+
+    # Fysieke robot constanten
+    loadcell_distance: 0.455        # distance between load cells divided by 2 [m]
+    K_T: 1.0
+
+    # Simulation parameters
+    dt: 0.001   # control loop timestep
+
+    M: 50.0      # translational virtual mass
+    B: 30.0      # translational damping
+
+    I: 50.0      # rotational virtual inertia
+    B_I: 30.0    # rotational damping
+
+    # Safety limits
+    V_MAX: 1.5   # max velocity (m/s)
+    OMEGA_MAX: 0.4 # max rotation speed
+
+    # Filtering
+    force_deadband: 5.0
+    #forces       1  | 2  | 3  | 4  |  5   | 6   | 7  | 8  
+    #test_force: [0.0, 0.0, 0.0, 0.0, -40.0, 40.0, 0.0, 0.0]
+
+    #test_force1: [0.0, 0.0, 0.0, 0.0, -40.0, 40.0, 0.0, 0.0]
+    
+
+    #force_filter_alpha: 0.1
+
+
+
+
+
+    

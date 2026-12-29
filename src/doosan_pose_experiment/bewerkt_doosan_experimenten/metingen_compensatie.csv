@@ -1,0 +1,69 @@
+Naam,Fx,Fy,Fz,Mx,My,Mz
+Metingen_experiment_fase_onbelast
+fase onbelast kwadrant1_goed,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000
+fase onbelast kwadrant2_goed,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000
+fase onbelast kwadrant3_goed,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000
+fase onbelast kwadrant4_goed,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000
+fase onbelast kwadrant1_slecht,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000
+fase onbelast kwadrant2_slecht,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000
+fase onbelast kwadrant3_slecht,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000
+fase onbelast kwadrant4_slecht,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000
+Metingen_experiment_fase_Z_kracht
+fase Z_kracht kwadrant1_goed,1.1944,0.3732,25.6653,-0.3422,0.0815,-0.4841
+fase Z_kracht kwadrant2_goed,0.4753,0.2592,28.3889,0.2359,-0.4230,0.0365
+fase Z_kracht kwadrant3_goed,0.7025,-0.8395,28.3355,-0.1905,0.0167,-0.2678
+fase Z_kracht kwadrant4_goed,0.2900,-0.4328,28.1254,-0.2823,-0.2967,-0.2223
+fase Z_kracht kwadrant1_slecht,2.2615,2.0232,27.0968,-0.0001,0.0002,-0.1374
+fase Z_kracht kwadrant2_slecht,0.0668,1.2192,27.8129,-0.0000,-0.0000,-0.0459
+fase Z_kracht kwadrant3_slecht,1.4218,-0.1630,28.1735,-0.0000,0.0000,0.0312
+fase Z_kracht kwadrant4_slecht,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000
+Metingen_experiment_fase_X_moment
+fase X_moment armlengte1 kwadrant1_goed,1.0210,-0.2047,29.2983,-4.8343,-0.0546,-0.3952
+fase X_moment armlengte1 kwadrant2_goed,0.1352,0.4720,30.8788,-4.1378,-0.1114,0.0361
+fase X_moment armlengte1 kwadrant3_goed,0.8700,0.1453,31.2394,-4.0581,-0.1620,-0.1825
+fase X_moment armlengte1 kwadrant4_goed,0.0435,-0.6252,31.9432,-4.2668,-0.0677,0.0637
+fase X_moment armlengte1 kwadrant1_slecht,1.3033,-12.5464,29.8015,0.0000,-0.0001,0.0674
+fase X_moment armlengte1 kwadrant2_slecht,-1.8041,-12.7978,29.4580,0.0001,0.0000,0.0950
+fase X_moment armlengte1 kwadrant3_slecht,-1.5113,11.5763,28.4030,-0.0004,0.0003,0.6141
+fase X_moment armlengte1 kwadrant4_slecht,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000
+fase X_moment armlengte2 kwadrant1_goed,0.5287,-0.9179,30.4066,-7.3055,-0.1187,-0.4836
+fase X_moment armlengte2 kwadrant2_goed,-0.2919,0.6303,31.1021,-6.3464,-0.0148,-0.0071
+fase X_moment armlengte2 kwadrant3_goed,1.4145,-0.8429,27.0613,5.8111,-0.0788,-0.4542
+fase X_moment armlengte2 kwadrant4_goed,-0.2872,-0.6203,32.5332,-6.6511,-0.2154,-0.0848
+fase X_moment armlengte2 kwadrant1_slecht,2.3144,-20.0304,29.2117,-0.0000,0.0001,-0.0850
+fase X_moment armlengte2 kwadrant2_slecht,-3.5677,-19.2167,28.5536,0.0000,0.0000,0.0035
+fase X_moment armlengte2 kwadrant3_slecht,6.6152,-17.6253,34.2044,-0.0000,0.0000,0.0008
+fase X_moment armlengte2 kwadrant4_slecht,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000
+fase X_moment armlengte3 kwadrant1_goed,0.2003,-2.0171,29.3802,7.6805,0.0974,-0.3801
+fase X_moment armlengte3 kwadrant2_goed,-0.5358,0.0866,32.3979,8.7488,-0.3495,0.1115
+fase X_moment armlengte3 kwadrant3_goed,0.5637,-1.7095,30.1708,8.3444,0.1251,-0.1663
+fase X_moment armlengte3 kwadrant4_goed,0.5349,-1.6003,30.2343,8.3737,-0.3402,-0.0601
+fase X_moment armlengte3 kwadrant1_slecht,3.0505,-27.5529,28.8329,-0.0001,0.0003,-0.2038
+fase X_moment armlengte3 kwadrant2_slecht,-4.3911,-26.0075,28.0432,-0.0000,-0.0000,-0.0701
+fase X_moment armlengte3 kwadrant3_slecht,8.3898,-23.2963,35.4949,0.0000,-0.0000,-0.0593
+fase X_moment armlengte3 kwadrant4_slecht,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000
+Metingen_experiment_fase_Y_moment
+fase Y_moment armlengte1 kwadrant1_goed,0.5263,-1.1007,29.1925,-0.8412,-4.0780,-0.4244
+fase Y_moment armlengte1 kwadrant2_goed,-0.2182,0.8357,31.4168,0.1953,-4.6753,0.1087
+fase Y_moment armlengte1 kwadrant3_goed,0.2813,-0.6531,31.2036,-0.0815,-4.1147,-0.1717
+fase Y_moment armlengte1 kwadrant4_goed,-0.4517,-0.3709,31.1021,-0.0514,-4.3046,-0.0062
+fase Y_moment armlengte1 kwadrant1_slecht,8.0708,0.1508,33.4429,-0.0000,0.0001,-0.0640
+fase Y_moment armlengte1 kwadrant2_slecht,-8.4268,-3.0156,33.8270,0.0001,0.0001,0.1255
+fase Y_moment armlengte1 kwadrant3_slecht,-12.2826,1.0744,29.1299,-0.0001,0.0001,0.1439
+fase Y_moment armlengte1 kwadrant4_slecht,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000
+fase Y_moment armlengte2 kwadrant1_goed,1.4974,-2.0635,31.3118,-1.0141,-6.3473,-0.4936
+fase Y_moment armlengte2 kwadrant2_goed,-0.6728,0.1991,33.1908,0.3804,-6.8083,0.0713
+fase Y_moment armlengte2 kwadrant3_goed,1.5199,-0.1300,27.9123,0.3508,6.3745,-0.0315
+fase Y_moment armlengte2 kwadrant4_goed,-0.1611,-0.7374,34.0076,0.1301,6.5679,-0.0175
+fase Y_moment armlengte2 kwadrant1_slecht,12.7902,-0.7304,32.4197,-0.0001,0.0003,-0.1686
+fase Y_moment armlengte2 kwadrant2_slecht,-13.6823,-5.3861,35.4800,-0.0001,-0.0000,-0.1096
+fase Y_moment armlengte2 kwadrant3_slecht,-18.2991,3.0500,31.3546,-0.0001,0.0001,0.2121
+fase Y_moment armlengte2 kwadrant4_slecht,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000
+fase Y_moment armlengte3 kwadrant1_goed,0.3288,-0.5376,30.2657,-0.7550,-8.4172,-0.4588
+fase Y_moment armlengte3 kwadrant2_goed,-0.5366,-0.0152,32.0763,0.1256,-8.8706,-0.0086
+fase Y_moment armlengte3 kwadrant3_goed,0.5029,0.2736,28.1930,-0.0586,-8.6557,-0.2183
+fase Y_moment armlengte3 kwadrant4_goed,-0.0594,-0.6075,32.5304,-0.2603,-8.7905,-0.0853
+fase Y_moment armlengte3 kwadrant1_slecht,-10.1309,4.8792,20.5176,0.0002,-0.0006,0.3756
+fase Y_moment armlengte3 kwadrant2_slecht,-19.1711,-7.9815,36.9481,-0.0000,-0.0000,-0.0817
+fase Y_moment armlengte3 kwadrant3_slecht,-22.8921,5.5318,33.1582,-0.0002,0.0002,0.3044
+fase Y_moment armlengte3 kwadrant4_slecht,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000

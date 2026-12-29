@@ -1,0 +1,58 @@
+Naam,fout in %
+Metingen_experiment_fase_Z_kracht,nan
+fase Z_kracht kwadrant1_goed,8.38
+fase Z_kracht kwadrant2_goed,1.34
+fase Z_kracht kwadrant3_goed,1.15
+fase Z_kracht kwadrant4_goed,0.40
+fase Z_kracht kwadrant1_slecht,3.27
+fase Z_kracht kwadrant2_slecht,0.72
+fase Z_kracht kwadrant3_slecht,0.57
+fase Z_kracht kwadrant4_slecht,100.00
+fase X_moment armlengte1 kwadrant1_goed,11.96
+fase X_moment armlengte1 kwadrant2_goed,4.17
+fase X_moment armlengte1 kwadrant3_goed,6.01
+fase X_moment armlengte1 kwadrant4_goed,1.18
+fase X_moment armlengte1 kwadrant1_slecht,100.00
+fase X_moment armlengte1 kwadrant2_slecht,100.00
+fase X_moment armlengte1 kwadrant3_slecht,99.99
+fase X_moment armlengte1 kwadrant4_slecht,100.00
+fase X_moment armlengte2 kwadrant1_goed,8.84
+fase X_moment armlengte2 kwadrant2_goed,5.45
+fase X_moment armlengte2 kwadrant3_goed,13.42
+fase X_moment armlengte2 kwadrant4_goed,0.91
+fase X_moment armlengte2 kwadrant1_slecht,100.00
+fase X_moment armlengte2 kwadrant2_slecht,100.00
+fase X_moment armlengte2 kwadrant3_slecht,100.00
+fase X_moment armlengte2 kwadrant4_slecht,100.00
+fase X_moment armlengte3 kwadrant1_goed,15.66
+fase X_moment armlengte3 kwadrant2_goed,3.93
+fase X_moment armlengte3 kwadrant3_goed,8.37
+fase X_moment armlengte3 kwadrant4_goed,8.05
+fase X_moment armlengte3 kwadrant1_slecht,100.00
+fase X_moment armlengte3 kwadrant2_slecht,100.00
+fase X_moment armlengte3 kwadrant3_slecht,100.00
+fase X_moment armlengte3 kwadrant4_slecht,100.00
+fase Y_moment armlengte1 kwadrant1_goed,5.55
+fase Y_moment armlengte1 kwadrant2_goed,8.28
+fase Y_moment armlengte1 kwadrant3_goed,4.70
+fase Y_moment armlengte1 kwadrant4_goed,0.31
+fase Y_moment armlengte1 kwadrant1_slecht,100.00
+fase Y_moment armlengte1 kwadrant2_slecht,100.00
+fase Y_moment armlengte1 kwadrant3_slecht,100.00
+fase Y_moment armlengte1 kwadrant4_slecht,100.00
+fase Y_moment armlengte2 kwadrant1_goed,5.43
+fase Y_moment armlengte2 kwadrant2_goed,1.43
+fase Y_moment armlengte2 kwadrant3_goed,5.03
+fase Y_moment armlengte2 kwadrant4_goed,2.15
+fase Y_moment armlengte2 kwadrant1_slecht,100.00
+fase Y_moment armlengte2 kwadrant2_slecht,100.00
+fase Y_moment armlengte2 kwadrant3_slecht,100.00
+fase Y_moment armlengte2 kwadrant4_slecht,100.00
+fase Y_moment armlengte3 kwadrant1_goed,7.57
+fase Y_moment armlengte3 kwadrant2_goed,2.59
+fase Y_moment armlengte3 kwadrant3_goed,4.95
+fase Y_moment armlengte3 kwadrant4_goed,3.47
+fase Y_moment armlengte3 kwadrant1_slecht,99.99
+fase Y_moment armlengte3 kwadrant2_slecht,100.00
+fase Y_moment armlengte3 kwadrant3_slecht,100.00
+fase Y_moment armlengte3 kwadrant4_slecht,100.00
